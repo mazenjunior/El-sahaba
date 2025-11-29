@@ -1,0 +1,206 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(13, 12, 12);
+ color: aliceblue;
+}
+nav{
+    height: 10vh;
+    color: black;
+    background-color: rgb(237, 237, 237);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+
+
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+nav img{
+    width: 60px;
+    border-radius: 50px;
+}
+nav h3{
+    font-size: 25px;
+
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    gap: 20px 20px;
+    
+    list-style: none;
+    color: rgb(14, 14, 14);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   
+    
+}
+li{
+transition: 0.5s ;
+}
+
+li:hover{
+    cursor: pointer;
+    transform: scale(1.01);
+    color: rgb(18, 18, 222);
+
+}
+
+nav input{
+    padding: 5px;
+    border-radius: 20px;
+    border: 2px solid black;
+}
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 40px;
+    margin-top: 20px ;
+
+}
+.sahaba{
+ 
+    border: 2px solid rgb(47, 201, 215);
+    border-radius: 30px;
+    width: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px 20px ;
+    margin-left: 40px;
+    transition: 0.5s ;
+}
+.sahaba ol{
+    list-style-type: decimal;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.sahaba img{
+    width: 150px;
+    border-radius: 10px;
+}
+.sahaba h2{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 30px;
+}
+
+.sahaba li:hover{
+    cursor: pointer;
+    transform: scale(1.01);
+    color: rgb(17, 212, 243);
+
+}
+.sahaba:hover{
+     cursor: pointer;
+     filter: drop-shadow(0 0 30px rgb(41, 200, 221));
+     background-color: rgb(47, 205, 205);
+    transform: scale(1.01);
+   
+}
+
+.albums{
+      display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 30vh;
+}
+
+.maqsoum{
+ 
+    border: 2px solid rgb(216, 93, 93);
+    border-radius: 30px;
+    width: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px 20px ;
+    margin-left: 40px;
+    transition: 0.5s ;
+}
+.maqsoum ul{
+    list-style-type: decimal;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    color: whitesmoke;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.maqsoum img{
+    width: 150px;
+    border-radius: 10px;
+}
+.maqsoum h2{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 30px;
+}
+
+.maqsoum li:hover{
+    cursor: pointer;
+    transform: scale(1.01);
+    color: rgb(213, 58, 58);
+
+}
+.maqsoum:hover{
+     cursor: pointer;
+     filter: drop-shadow(0 0 20px rgb(217, 91, 91));
+     background-color: rgb(211, 81, 81);
+    transform: scale(1.01);
+   
+}
+.spotify img{
+    width: 20vh;
+    border-radius: 90px;
+}
+.spotify {
+    
+    background-color: rgba(255, 145, 0, 0.298);
+     display: flex;
+    flex-direction: row;
+    gap: 20px;
+    font-family: Arial, Helvetica, sans-serif;    
+    width: 70vh;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+.spotify button{
+ background: transparent;
+ color: whitesmoke;
+ border: 1px solid whitesmoke;
+ border-radius: 20px;
+ padding: 15px;
+ height: 30px;
+ transition: 0.5s;
+  margin-top: 50px;
+   
+}
+.spotify button:hover{
+    cursor: pointer;
+    background-color: rgb(228, 150, 34);
+    color: black;
+    filter: drop-shadow(0 0 10px rgb(168, 99, 14));
+    border: 1px solid saddlebrown;
+
+}
+.spotify:hover{
+    cursor: pointer;
+    border-radius: 50px;
+     filter: drop-shadow(0 0 10px rgb(168, 99, 14));
+     border: 1px solid saddlebrown;
+    transform: scale(1.01);
+}
+.spotify p{
+    margin-top: 50px;
+}
